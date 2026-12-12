@@ -1,5 +1,7 @@
 # Rochester chemical-engineering and applied-physics notebooks
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Fourier harmonics](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/series.md) · [Diffusion and boundary values](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/transport.md) · [Polarization and phase](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/polarization.md)
+
 A historical Mathematica collection spanning mathematical methods, statistical/thermodynamic calculations, and polarization optics. Topics below are based on inspected cells rather than assumptions about course numbers.
 
 ## Functions and engineering applications
